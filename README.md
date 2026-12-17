@@ -2,7 +2,7 @@
 
 # 🍮 Paloma Eduarda Soares Leite 🧡
 
-<img src="https://media1.tenor.com/m/CrBiIaov7tUAAAAC/pompompurin-sanrio.gif" width="190" alt="Pompompurin animated GIF" />
+<img src="baixados.jpg" width="760" alt="Pompompurin em cenário amarelo com pudins e estrelas" />
 
 ### ✨ Building sweet solutions, one line of code at a time ✨
 
