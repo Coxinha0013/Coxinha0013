@@ -2,16 +2,16 @@
 
 # 🍮 Paloma Eduarda Soares Leite 🧡
 
-<img src="baixados.jpg" width="760" alt="Pompompurin em cenário amarelo com pudins e estrelas" />
+<img src="https://media1.tenor.com/m/CrBiIaov7tUAAAAC/pompompurin-sanrio.gif" width="190" alt="Pompompurin animated GIF" />
 
 ### ✨ Building sweet solutions, one line of code at a time ✨
 
-<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=700&size=22&duration=3200&pause=900&color=F28C28&center=true&vCenter=true&width=680&lines=Computer+Science+Student+%F0%9F%8E%93;Technology+Intern+at+Globo+%F0%9F%92%BB;Software+Engineering+%7C+Cloud+Computing+%E2%98%81%EF%B8%8F;Welcome+to+my+cozy+coding+corner+%F0%9F%8D%AE" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=700&size=22&duration=3200&pause=900&color=F28C28&center=true&vCenter=true&width=680&lines=Computer+Science+Student;Technology+Intern+at+Globo;Software+Engineering+%7C+Cloud+Computing;Welcome+to+my+cozy+coding+corner" alt="Animated introduction" />
 
 <br>
 
-![Orange](https://img.shields.io/badge/Theme-Tangerine%20%26%20Pudding-F28C28?style=for-the-badge&labelColor=8B5E3C)
-![Brazil](https://img.shields.io/badge/Portugu%C3%AAs-Nativo-FFC857?style=for-the-badge&labelColor=8B5E3C)
+![Theme](https://img.shields.io/badge/Theme-Tangerine%20%26%20Pudding-F28C28?style=for-the-badge&labelColor=8B5E3C)
+![Português](https://img.shields.io/badge/Portugu%C3%AAs-Nativo-FFC857?style=for-the-badge&labelColor=8B5E3C)
 ![English](https://img.shields.io/badge/English-Intermediate-F28C28?style=for-the-badge&labelColor=8B5E3C)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-F28C28?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/palomaeduarda)
